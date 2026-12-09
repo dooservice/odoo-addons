@@ -31,3 +31,6 @@ odoo -d test -i dooservice_connect --test-tags /dooservice_connect --stop-after-
 ## License
 
 LGPL-3.0, like Odoo's own modules.
+
+"Dooservice" and its logo are trademarks and are not covered by the license: see
+[TRADEMARK.md](TRADEMARK.md). Contributions require the [Contributor License Agreement](CLA.md).
