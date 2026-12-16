@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<t t-call="web.login_layout">
+    <h5 class="text-center mb-3" t-out="texts['title']"/>
+    <t t-if="state == 'asking'">
+        <p t-out="texts['body']"/>
+        <form method="post" action="/_dooservice/authorize">
+            <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+            <input type="hidden" name="token" t-att-value="token"/>
+            <div class="d-grid gap-1 pt-3">
+                <button type="submit" class="btn btn-primary" t-out="texts['allow']"/>
+                <a class="btn btn-link" t-att-href="landing" t-out="texts['cancel']"/>
+            </div>
+        </form>
+    </t>
+    <p t-if="state == 'done'" t-out="texts['done']"/>
+    <p t-if="state == 'refused'" t-out="texts['refused']"/>
+</t>
